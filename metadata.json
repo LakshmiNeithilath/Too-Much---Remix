@@ -1,0 +1,8 @@
+{
+  "name": "Remix TOO MUCH (Queer Life – India Edition)",
+  "description": "An autobiographical narrative 2D retro runner tracing the journey of a queer Indian woman through school, college, corporate life, and pride.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
